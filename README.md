@@ -1,4 +1,4 @@
-# Preprocessing Mismatches Can Reverse Cross-Acquisition Transfer Conclusions in DAS Microseismic Detection
+# Preprocessing Mismatches Can Reverse Transfer Conclusions Across Acquisitions in DAS Microseismic Detection
 
 Md Shokor A. Rahaman, Jafreezal Jaafar, Afroza Afrin, Md Tahmid Ashraf Chowdhury,
 Mohd Safuwan Shahabudin and Irving Vitra Paputungan
